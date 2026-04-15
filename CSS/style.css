@@ -1,0 +1,92 @@
+* {
+    margin: 0;
+    padding: 0;
+    border-collapse: collapse;
+}
+
+body {
+    background-color: rgba(0, 0, 0, 0.9);
+}
+
+main {
+    margin-left: 16px;
+    margin-top: 40px;
+    margin-bottom: 40px;
+}
+
+.grid_container_general {
+    display: grid;
+    grid-template-rows: auto;
+    width: 40%;
+    margin: auto;
+    text-align: center;
+    padding-top: 150px;
+}
+
+.grid_container0 {
+    border: 2px solid black;
+    padding-top: 20px;
+    /* padding-bottom: 20px; */
+    background-color: rgb(0, 0, 0);
+    border: 2px solid rgb(0, 255, 145);
+
+}
+
+h1, p {
+    padding-bottom: 12px;
+    padding-top: 8px;
+    color: rgb(0, 255, 145);
+}
+
+input {
+    padding: 4px 8px;
+    border: 2px solid rgb(0, 255, 145);
+    border-radius: 0px;
+    margin-top: 8px;
+    margin-bottom: 12px;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    background-color: black;
+    color: rgb(0, 255, 145);
+    width: 30px;
+    height: 20px;
+}
+
+button {
+    border: 1px solid rgb(0, 255, 145);
+    border-radius: 0px;
+    background-color: black;
+    padding: 4px 8px;
+    color: rgb(0, 255, 145);
+    margin-top: 8px;
+    margin-bottom: 12px;
+}
+
+.grid_container1 {
+    display: grid;
+    border: 2px solid rgb(0, 255, 145);
+    background-color: black;
+    padding-top: 20px;
+    padding-bottom: 20px;
+}
+
+.out {
+    border: 1px solid rgb(0, 255, 145);
+    width: 50%;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+h3 {
+    border: 2px solid rgb(0, 255, 145);
+    color: rgb(0, 255, 145);
+    /* margin-left: 200px; */
+    /* margin-right: 200px; */
+    /* margin-bottom: 4px; */
+    /* margin-top: 8px; */
+    padding-top: 16px;
+    padding-bottom: 16px;
+    padding-left: 12px;
+    padding-right: 12px;
+}
